@@ -1,0 +1,10 @@
+print("====Employee WAGE calculator====")
+name = input("Enter employee name:")
+Daily_wage = float("Enter daily wage:Rs.")
+working_days = int(input("Enter number of working days:"))
+total_wages = daily_wage*working_days
+print("\n===Employee payment details===")
+print("Employee name",name)
+print("Daily wage",Daily_wage)
+print("working days",working_days)
+print("Total payable wages:Rs."total wages)
